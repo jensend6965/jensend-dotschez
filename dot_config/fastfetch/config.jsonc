@@ -1,0 +1,123 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "#9363c1",
+      "2": "#a263b1"
+    },
+    "padding": {
+      "top": 1,
+      "left": 2
+    }
+  },
+  "display": {
+    "separator": " ",
+    "color": {
+      "keys": "#938bc1",
+      "title": "#a281b1"
+    },
+    "percent": {
+      "type": 1,
+      "color": {
+        "green": "#ad85a7",
+        "yellow": "#b2acd3",
+        "red": "#fd4663"
+      }
+    }
+  },
+  "modules": [
+    {
+      "type": "command",
+      "key": " ",
+      "text": "printf '\\033[36m╭─── \\033[35m%s\\033[36m ───╮\\033[0m\\n' \"$USER\""
+    },
+    {
+      "type": "title",
+      "key": "│ {#32}󰇅 host       {#keys} │",
+      "format": "{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "│ {#31}󰣇 os         {#keys} │"
+    },
+    {
+      "type": "command",
+      "key": "│ {#31}󰃭 age        {#keys} │",
+      "text": "b=$(stat -c %W / 2>/dev/null); [ \"$b\" = 0 ] && b=$(stat -c %W /etc 2>/dev/null); [ \"$b\" = 0 ] && b=$(stat -c %Y /etc/os-release); awk -v b=\"$b\" 'BEGIN{d=int((systime()-b)/86400); printf \"%d day%s\", d, (d==1?\"\":\"s\")}'"
+    },
+    {
+      "type": "host",
+      "key": "│ {#32}󰌢 host       {#keys} │"
+    },
+    {
+      "type": "kernel",
+      "key": "│ {#33}󰒋 kernel     {#keys} │"
+    },
+    {
+      "type": "uptime",
+      "key": "│ {#34}󰅐 uptime     {#keys} │"
+    },
+    {
+      "type": "packages",
+      "key": "│ {#35}󰏖 packages   {#keys} │"
+    },
+    {
+      "type": "shell",
+      "key": "│ {#36}󰆍 shell      {#keys} │"
+    },
+    {
+      "type": "display",
+      "key": "│ {#31}󰍹 display    {#keys} │"
+    },
+    {
+      "type": "de",
+      "key": "│ {#32}󰧨 desktop    {#keys} │"
+    },
+    {
+      "type": "wm",
+      "key": "│ {#32}󰖲 compositor {#keys} │"
+    },
+    {
+      "type": "theme",
+      "key": "│ {#33}󰏘 theme      {#keys} │",
+      "format": "{theme2}"
+    },
+    {
+      "type": "icons",
+      "key": "│ {#34}󰀻 icons      {#keys} │",
+      "format": "{icons2}"
+    },
+    {
+      "type": "cpu",
+      "key": "│ {#33}󰻠 cpu        {#keys} │"
+    },
+    {
+      "type": "gpu",
+      "key": "│ {#34}󰢮 gpu        {#keys} │"
+    },
+    {
+      "type": "memory",
+      "key": "│ {#35} memory     {#keys} │"
+    },
+    {
+      "type": "disk",
+      "key": "│ {#36}󰉉 disk       {#keys} │",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "key": "├───────────────┤"
+    },
+    {
+      "type": "colors",
+      "key": "│ {#39} colors     {#keys} │",
+      "symbol": "circle"
+    },
+    {
+      "type": "custom",
+      "key": "╰───────────────╯"
+    }
+  ]
+}
