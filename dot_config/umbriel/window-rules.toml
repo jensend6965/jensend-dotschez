@@ -138,3 +138,10 @@ border_color_unfocused = "#85557dFF"
 match.app_id = 'herdr\-app'
 default_maximize = true
 default_workspace = "tech"
+# Vespera: wrote new window_rule entry; hand edits are welcome.
+[[window_rule]]
+match.app_id = "kitty"
+default_floating = true
+# Vespera: wrote window_rule[15].default_floating_size_px; hand edits are welcome.
+default_floating_size_px = { height = 500, width = 950 }
+default_position = { anchor = "top_left", x = 10, y = 10 }

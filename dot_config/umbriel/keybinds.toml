@@ -104,3 +104,11 @@
 "Mod+WheelDown" = "workspace-previous"
 # Vespera: wrote keybind Mod+O; hand edits are welcome.
 "Mod+O" = "overview-toggle"
+# Vespera: wrote keybind Mod+.; hand edits are welcome.
+"Mod+Ctrl+Right" = "window-modify-width-right 0.1"
+# Vespera: wrote keybind Mod+Ctrl+Left; hand edits are welcome.
+"Mod+Ctrl+Left" = "window-modify-width-left 0.1"
+# Vespera: wrote keybind Mod+Ctrl+Alt+Left; hand edits are welcome.
+"Mod+Ctrl+Alt+Left" = "window-modify-width-left 0.1"
+# Vespera: wrote keybind Mod+Ctrl+Alt+Right; hand edits are welcome.
+"Mod+Ctrl+Alt+Right" = "window-modify-width-right 0.1"

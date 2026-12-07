@@ -14,7 +14,7 @@
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
 # Vespera: wrote include.files; hand edits are welcome.
-files = ["appearance.toml", "animation.toml", "keybinds.toml", "window-rules.toml", "workspaces.toml", "workspace-rules.toml", "layer-rules.toml"]
+files = ["appearance.toml", "animation.toml", "keybinds.toml", "window-rules.toml", "workspaces.toml", "workspace-rules.toml"]
 
 [include.optional]
 files = ["noctalia.toml"]
@@ -144,6 +144,7 @@ QT_QPA_PLATFORMTHEME = "qt6ct"
 numlock_toggle = true
 
 [input.cursor]
+# Vespera: wrote input.cursor.theme; hand edits are welcome.
 theme = "Bibata-Modern-Ice"
 size = 32
 

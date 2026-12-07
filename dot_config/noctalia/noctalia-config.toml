@@ -2,16 +2,18 @@
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.6999999843537807
+    background_opacity = 0.69999998435378075
     capsule_radius = 0
     center = [ "workspaces", "notifications" ]
     concave_edge_corners = false
     end = [ "summary_2", "tray", "clock" ]
     font_family = "Maple Mono Normal"
     font_scale = 1.0999999828636646
-    margin_edge = 10
-    margin_ends = 10
+    margin_edge = 0
+    margin_ends = 600
     radius = 0
+    radius_bottom_left = 4
+    radius_bottom_right = 4
     radius_top_left = 0
     radius_top_right = 0
     start = [ "bar", "active_window", "audio_visualizer" ]
@@ -45,7 +47,7 @@ type = "clipboard"
 enabled = false
 
 [dock]
-background_opacity = 0.8499999810010195
+background_opacity = 0.84999998100101948
 concave_edge_corners = false
 cross_axis_padding = 4
 enabled = true
@@ -205,7 +207,7 @@ widget_order = [
         show_weather = true
 
 [notification]
-background_opacity = 0.6999999843537807
+background_opacity = 0.69999998435378075
 filter_order = [ "filter" ]
 position = "top_center"
 
@@ -220,7 +222,7 @@ position = "top_center"
     show_toast = false
 
 [osd]
-background_opacity = 0.6999999843537807
+background_opacity = 0.69999998435378075
 
 [plugins]
 enabled = [ "noctalia/screen_recorder", "tmelik/system-monitor", "noctalia/umbriel-companion" ]
@@ -286,13 +288,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/jensend/Pictures/Wallpapers/008.jpeg"
+    path = "/var/home/jensend/Pictures/Wallpapers/pexels-yakup-pekdemir-159905-26604707.jpg"
 
     [wallpaper.last]
-    path = "/home/jensend/Pictures/Wallpapers/008.jpeg"
+    path = "/var/home/jensend/Pictures/Wallpapers/pexels-yakup-pekdemir-159905-26604707.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/jensend/Pictures/Wallpapers/008.jpeg"
+    path = "/var/home/jensend/Pictures/Wallpapers/pexels-yakup-pekdemir-159905-26604707.jpg"
 
     [wallpaper.monitors.HEADLESS-1]
     path = "/home/jensend/Pictures/Wallpapers/003.jpg"
@@ -307,7 +309,7 @@ title_scroll = "on_hover"
 [widget.audio_visualizer]
 bands = 10
 capsule_fill = "on_surface_variant"
-capsule_opacity = 0.15
+capsule_opacity = 0.14999999999999999
 capsule_radius = "auto"
 centered = false
 mirrored = false
@@ -361,6 +363,7 @@ type = "tmelik/system-monitor:summary"
 
 [widget.summary_2]
 color = "primary"
+critical_color = "#F54242"
 show_cpu_usage = false
 show_disk = false
 show_download = false
@@ -402,10 +405,10 @@ show_label = false
 [widget.workspaces]
 anchor = true
 capsule_fill = "primary"
-empty_color = "shadow"
+empty_color = "primary_container"
 font_scale = 1.0
 hide_when_empty = false
-inactive_pill_size = 1.1
+inactive_pill_size = 1.1000000000000001
 max_label_chars = 8
 occupied_color = "primary_container"
 style = "minimal"
