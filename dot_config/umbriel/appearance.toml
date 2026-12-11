@@ -7,7 +7,7 @@
 [appearance]
 prefer_no_csd = true
 # Vespera: wrote appearance.corner_radius; hand edits are welcome.
-corner_radius = 0
+corner_radius = 4
 border_width = 3
 drag_opacity = 0.75
 opaque_fullscreen = true
@@ -28,6 +28,13 @@ saturation = 1.1
 
 [appearance.shadow]
 enabled = true
-softness = 10
-offset_x = 2
-offset_y = 2
+# Vespera: wrote appearance.shadow.softness; hand edits are welcome.
+softness = 5
+# Vespera: wrote appearance.shadow.offset_x; hand edits are welcome.
+offset_x = -5
+# Vespera: wrote appearance.shadow.offset_y; hand edits are welcome.
+offset_y = 5
+
+[appearance.title_bar]
+# Vespera: wrote appearance.title_bar.font; hand edits are welcome.
+font = "JetBrainsMono Nerd Font 10"

@@ -144,4 +144,15 @@ match.app_id = "kitty"
 default_floating = true
 # Vespera: wrote window_rule[15].default_floating_size_px; hand edits are welcome.
 default_floating_size_px = { height = 500, width = 950 }
-default_position = { anchor = "top_left", x = 10, y = 10 }
+# Vespera: wrote window_rule[15].default_position; hand edits are welcome.
+default_position = { anchor = "center", x = 0, y = 0 }
+# Vespera: wrote new window_rule entry; hand edits are welcome.
+[[window_rule]]
+match.app_id = 'app\.zen_browser\.zen'
+match.title = 'Picture\-in\-Picture'
+default_floating = true
+# Vespera: wrote window_rule[16].default_floating_size_px; hand edits are welcome.
+default_floating_size_px = { height = 460, width = 800 }
+default_pinned = true
+# Vespera: wrote window_rule[16].default_position; hand edits are welcome.
+default_position = { anchor = "left" , x = 10, y = 0 }

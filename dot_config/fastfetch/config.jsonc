@@ -31,7 +31,8 @@
     {
       "type": "command",
       "key": " ",
-      "text": "printf '\\033[36m╭─── \\033[35m%s\\033[36m ───╮\\033[0m\\n' \"$USER\""
+      "format": "{#keys}╭─── {#title}{}{#keys} ───╮",
+      "text": "printf %s \"$USER\""
     },
     {
       "type": "title",

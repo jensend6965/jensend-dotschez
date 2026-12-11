@@ -3,7 +3,7 @@
 name = "main"
 
 [workspace.layout]
-mode = "master"
+mode = "scrolling"
 # Vespera: wrote new workspace entry; hand edits are welcome.
 [[workspace]]
 name = "social"

@@ -239,9 +239,15 @@ action = "overview-open"
 [output]
 
 [output.DP-2]
+# Vespera: wrote output.DP-2.workspace_axis; hand edits are welcome.
+workspace_axis = "vertical"
 
 [output.DP-2.layout]
 mode = "scrolling"
+
+[output.V1]
+# Vespera: wrote output.V1.enabled; hand edits are welcome.
+enabled = false
 
 [workspaces]
 # Vespera: wrote workspaces.empty_above; hand edits are welcome.

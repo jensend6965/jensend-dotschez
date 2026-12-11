@@ -1,55 +1,67 @@
 disable_warning #true
 
 repositories {
+    local {
+        description "n/a"
+        uri "file:///home/jensend/.cache/local_repo/x86_64/stone.index"
+        priority 100
+    }
+    volatile {
+        enabled #false
+        description "The volatile aerynOS repository"
+        base-uri "https://cdn.aerynos.dev/"
+        version "stream/volatile"
+        priority 10
+    }
     unstable {
         description "aerynOS unstable package stream"
         base-uri "https://cdn.aerynos.dev/"
         version "stream/unstable"
         priority 0
     }
-    local {
-        description "Local package repository"
-        uri "file:///home/jensend/.cache/local_repo/x86_64/stone.index"
-        priority 100
-        active #true
-    }
 }
+
 packages {
-    acl-devel
     bash
     bash-completion
-    binutils
+    btop
     btrfs-progs
     build-essential
     ca-certificates
-    cairo-devel
-    cosmic-applets
-    cosmic-applibrary
-    cosmic-bg
-    cosmic-comp
-    cosmic-desktop
-    cosmic-edit
-    cosmic-files
-    cosmic-greeter
-    cosmic-icons
-    cosmic-idle
-    cosmic-initial-setup
-    cosmic-launcher
-    cosmic-notifications
-    cosmic-osd
-    cosmic-panel
-    cosmic-player
-    cosmic-randr
-    cosmic-screenshot
-    cosmic-session
-    cosmic-settings
-    cosmic-settings-daemon
-    cosmic-store
-    cosmic-term
-    cosmic-wallpapers
-    cosmic-workspaces
+    chezmoi
+
+    /* --- COSMIC packages ------------------------- */
+    // cosmic-applets
+    // cosmic-applibrary
+    // cosmic-bg
+    // cosmic-comp
+    // cosmic-desktop
+    // cosmic-edit
+    // cosmic-files
+    // cosmic-greeter
+    // cosmic-icons
+    // cosmic-idle
+    // cosmic-initial-setup
+    // cosmic-launcher
+    // cosmic-notifications
+    // cosmic-osd
+    // cosmic-panel
+    // cosmic-player
+    // cosmic-randr
+    // cosmic-screenshot
+    // cosmic-session
+    // cosmic-settings
+    // cosmic-settings-daemon
+    // cosmic-store
+    // cosmic-term
+    // cosmic-wallpapers
+    // cosmic-workspaces
+    // pkgset-aeryn-cosmic-minimal
+    // pkgset-aeryn-cosmic-recommended
+    // xdg-desktop-portal-cosmic
+    // xdg-desktop-portal-gtk
+    /* --- Standard packages ------------------------- */
     curl
-    curl-devel
     dash
     dbus
     dbus-broker
@@ -73,38 +85,22 @@ packages {
     font-noto-cjk
     font-noto-emoji
     font-opensans
-    g++
+    fontconfig-devel
+    freetype-devel
     gawk
-    gdk-pixbuf-devel
     gnome-disk-utility
-    gpu-screen-recorder
     grep
     gzip
+    gpu-screen-recorder
     hyperv-daemons
     intel-microcode
     iproute2
     iputils
-    jemalloc-devel
-    jq
-    just
     kbd
     kitty
     kmod
-    lcms2-devel
     less
-    libarchive-devel
-    libdisplay-info-devel
-    libdrm-devel
-    libei-devel
     liberation-fonts-ttf
-    libfuse2
-    libgbm-devel
-    libinput-devel
-    libjxl-devel
-    librsvg-devel
-    libwebp-devel
-    libxcb-devel
-    libxkbcommon-devel
     linux-firmware
     linux-firmware-amd-graphics
     linux-firmware-amd64-microcode
@@ -122,69 +118,57 @@ packages {
     linux-firmware-realtek
     linux-firmware-ti-connectivity
     linux-stable
+    luciole
     lvm2
-    mesa-libegl-devel
-    mesa-libgl-devel
-    meson
     moss
     nano
-    nlohmann-json
+    nodejs
     noctalia
+    noctalia-greeter
     nwg-look
     openssh
     os-artwork
-    pango-devel
+    papirus-icon-theme
     pciutils
-    pixman-devel
     pkgset-aeryn-base
     pkgset-aeryn-base-desktop
-    pkgset-aeryn-cosmic-minimal
-    pkgset-aeryn-cosmic-recommended
     pkgset-aeryn-utilities
     pkgset-aeryn-virtual
     plymouth
     procps
-    qemu-desktop
     qemu-guest-agent
+    qemu-desktop
     qt6ct
-    rust-devel
+    rust
     screen
     scx-tools
     sed
     shadow
     sof-firmware
     spice-vdagent
-    stb
     steam
     sudo-rs
     system76-scheduler
     systemd
     systemd-boot
     systemd-coredump
-    systemd-devel
     systemd-preset-aeryn
     systemd-resolved
     systemd-udev
     tar
-    tomlplusplus-devel
     tzdata
+    umbriel
     unzip
     usbutils
     util-linux
     uutils-coreutils
     vlc
     vm-curator
-    wayland-devel
-    wayland-protocols-devel
     wget
     which
-    wlroots-devel
-    xcb-util-wm-devel
-    xdg-desktop-portal-cosmic
-    xdg-desktop-portal-gtk
+    wl-clipboard-rs
+    xdg-desktop-portal-umbriel
     xfsprogs
-    xz-devel
-    yq
     zed
     zram-generator-defaults
 }
